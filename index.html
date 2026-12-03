@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 検索エンジン（Google等）にヒットさせない設定 -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>参考資料</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+      /* テキスト選択やスマホでの長押しメニューを抑止 */
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+    .article-container {
+      max-width: 800px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .article-container img {
+      display: block;
+      width: 100%;
+      height: auto;
+      /* 画像のドラッグ保存を抑止 */
+      pointer-events: none;
+    }
+  </style>
+</head>
+<!-- 右クリックメニューを抑止 -->
+<body oncontextmenu="return false;">
+  <div class="article-container">
+    <img src="p1.png" alt="">
+  </div>
+</body>
+</html>
